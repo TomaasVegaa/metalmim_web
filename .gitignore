@@ -1,0 +1,11 @@
+# Archivos de SO
+.DS_Store
+Thumbs.db
+
+# Configuración y Credenciales
+.env
+# DB exports can be kept or ignored
+# database/
+
+# Archivos de log
+*.log
